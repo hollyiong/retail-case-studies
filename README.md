@@ -1,11 +1,11 @@
-# Case Study N — [Business question as the title]
+# Retail case studies
 
-**Context** · one or two lines: role, category, scale
-**The question** · the decision that actually needed making
-**What I had** · data sources and constraints
-**What I did** · 3–5 numbered steps
-**What I found** · the insight, in one or two sentences
-**What changed** · the decision that followed
-**Result** · bullets, numbers only
-**What I'd do differently** · one line — shows judgement
-**What this demonstrates** · one line — the transferable skill
+Three written case studies from commercial roles in luxury travel retail.
+Each follows the same structure: **business problem → what I did → decision taken → result → what it demonstrates.**
+
+No brand, employer or system names are disclosed. Figures are those already
+published in my CV and portfolio.
+
+1. [Customer portfolio segmentation and repeat purchase](case-01-segmentation.md)
+2. [Recovering share after a competitor price move](case-02-pricing.md)
+3. [Reallocating people and incentives across a 30-person team](case-03-productivity.md)
