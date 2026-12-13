@@ -1,7 +1,8 @@
 # Retail case studies
 
 Three written case studies from commercial roles in luxury travel retail.
-Each follows the same structure: **business problem → what I did → decision taken → result → what it demonstrates.**
+Each follows the same structure: 
+**business problem → what I did → decision taken → result → what it demonstrates.**
 
 No brand, employer or system names are disclosed. Figures are those already
 published in my CV and portfolio.
